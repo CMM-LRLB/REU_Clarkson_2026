@@ -1,2 +1,2 @@
 # REU_Clarkson_2026
-Undergrad Research Internship 2026
+Christopher Mitchell - chrismattmitch@gmail.com
