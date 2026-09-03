@@ -4,7 +4,8 @@
 /*                                                                                                                  */
 /*      This program records the signal for a given interval and then PAUSES to analyse the signal for pulses       */
 /*      program will catalog pulses to a csv and can also record the signal to a csv.                               */
-/*      Occasionally the program run into some sort of buffer error, usually on closing the csv files.              */
+/*      Occasionally the program can run into some sort of buffer error, usually on closing the csv files...        */
+/*      I did not have the time to find a solution.                                                                 */
 
 #include "sample.h"
 #include <time.h>
